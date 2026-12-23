@@ -1,30 +1,25 @@
 # Nicholi Butterfield
 
-**AI systems and full-stack builder.** I build local-first apps, multi-agent tooling, and small products that run on hardware you own or in a browser tab.
+**Software Engineer · AI Systems & Local-First Infrastructure**
 
-Most of my work is **TypeScript, Python, React and Next.js**, with a bias toward *local-first*: no account, no upload, no server bill. I also build and run a crew of AI agents (coordinator, engineer, reviewer, security) as part of the build loop.
+Building production multi-agent runtimes, local LLM inference pipelines, and full-stack TypeScript/Python systems designed to run fast, predictably, and under strict security boundaries.
 
-## Live
+## Active Projects
 
-- **[METANOIA](https://metanoia4.com)**: a Christian streetwear store I launched on Shopify.
-- **[Car Market Auto Sales](https://car-market1.vercel.app)**: a production dealership website I built (Next.js, TypeScript, Supabase), deployed on Vercel.
+| Repository | Description | Stack |
+| --- | --- | --- |
+| **[jev-crew-routing](https://github.com/nicholibb-prog/jev-crew-routing)** | Local multi-model AI routing proxy & secret-scanning gate | Node.js |
+| **[okkin-agent](https://github.com/nicholibb-prog/okkin-agent)** | Local autonomous 21-tool LLM agent runtime with persistent shared memory & 11/11 tests | Node.js |
+| **[pypath](https://github.com/nicholibb-prog/pypath)** | Interactive full-stack Python learning platform | TypeScript, React, Python |
+| **[datum](https://github.com/nicholibb-prog/datum)** | 127-feed real-time geopolitics & OSINT dashboard | Next.js, TypeScript, Vitest, Playwright |
+| **[local-llm-stack](https://github.com/nicholibb-prog/local-llm-stack)** | RTX 4070 local LLM serving & QLoRA fine-tuning pipeline | Python, CUDA, Local LLMs |
 
-## Featured projects
+## Engineering Focus
 
-| Project | What it is | Stack |
-|---|---|---|
-| **dealership-site** | Production dealership site: inventory with filters, vehicle pages, payment calculator, SEO structured data, and a PIN-protected admin with an AI listing generator | Next.js 14, TypeScript, Tailwind CSS, Supabase |
-| **PyPath** | Local-first 30-day Python 3 tutor: code runs in the browser with Pyodide, progress stays in IndexedDB, no account or backend | React, TypeScript, Vite, Pyodide, CodeMirror 6 |
-| **Worldview** | Local news desk that samples ten news wires, keeps disagreeing accounts side by side, and scores where they diverge | Python (stdlib + PyYAML + requests), static HTML |
-| **[agent-office](https://github.com/nicholibb-prog/agent-office)** | 3D office where a team works alongside coding agents at desks, shares live terminals, talks over voice, and tracks GitHub work | TypeScript, Three.js, WebSockets |
+- **Multi-Agent Architecture:** Explicit routing boundaries, fail-closed secret-scanning gates, sandboxed tool execution, and persistent cross-session memory.
+- **Local LLM Serving & Fine-Tuning:** Consumer-GPU inference optimization (RTX 4070), VRAM/RAM budgeting, and QLoRA fine-tuning pipelines.
+- **Full-Stack & Real-Time Systems:** End-to-end TypeScript, Next.js, React, Node.js, and Python applications backed by automated unit and E2E test suites (Vitest, Playwright).
 
-## What I work on
+## Core Stack
 
-- **AI agents and routing:** agent crews with real handoffs, privacy gates, sandboxes and fail-closed guards
-- **Local inference:** running models on owned hardware, model routing, memory budgeting
-- **Full-stack web apps:** Next.js storefronts and business sites with admin dashboards, SEO and payments
-- **Browser-native learning tools:** Pyodide, in-browser text-to-speech, no-backend progress
-
-## Repos
-
-My only public code repository right now is [agent-office](https://github.com/nicholibb-prog/agent-office). The other projects above are private while I finish docs and security cleanup.
+`TypeScript` · `Node.js` · `Next.js` · `React` · `Python` · `Vitest` · `Playwright` · `Local LLMs` · `QLoRA`
