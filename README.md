@@ -8,10 +8,10 @@ Building production multi-agent runtimes, local LLM inference pipelines, and ful
 
 | Repository | Description | Stack |
 | --- | --- | --- |
+| **[datum](https://github.com/nicholibb-prog/datum)** | 127-feed real-time geopolitics & OSINT dashboard | Next.js, TypeScript, Vitest, Playwright |
+| **[pypath-demo](https://github.com/nicholibb-prog/pypath-demo)** · **[Live Demo](https://nicholibb-prog.github.io/pypath-demo/)** | Interactive full-stack Python learning platform | TypeScript, React, Python |
 | **[jev-crew-routing](https://github.com/nicholibb-prog/jev-crew-routing)** | Local multi-model AI routing proxy & secret-scanning gate | Node.js |
 | **[okkin-agent](https://github.com/nicholibb-prog/okkin-agent)** | Local autonomous 21-tool LLM agent runtime with persistent shared memory & 11/11 tests | Node.js |
-| **[pypath](https://github.com/nicholibb-prog/pypath)** | Interactive full-stack Python learning platform | TypeScript, React, Python |
-| **[datum](https://github.com/nicholibb-prog/datum)** | 127-feed real-time geopolitics & OSINT dashboard | Next.js, TypeScript, Vitest, Playwright |
 | **[local-llm-stack](https://github.com/nicholibb-prog/local-llm-stack)** | RTX 4070 local LLM serving & QLoRA fine-tuning pipeline | Python, CUDA, Local LLMs |
 
 ## Engineering Focus
